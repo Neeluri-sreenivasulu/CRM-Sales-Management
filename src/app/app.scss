@@ -1,31 +1,4 @@
-
 :host {
   display: block;
-  min-height: 100%;
-}
-
-.demo-container {
   min-height: 100vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 24px;
-}
-
-.demo-card {
-  width: 100%;
-  max-width: 550px;
-}
-
-mat-card-content {
-  padding-top: 20px;
-}
-
-mat-card-content h2 {
-  font-size: 22px;
-  font-weight: 500;
-}
-
-mat-card-content p {
-  color: var(--mat-sys-on-surface-variant);
 }

@@ -1,0 +1,32 @@
+<div class="app-layout">
+    <!-- sidebar -->
+    <aside class="sidebar" [class.collapsed]="isSidebarCollapsed()">
+        <div class="sidebar-header">
+            <h2>CRM</h2>
+        </div>
+        <nav class="sidebar-nav">
+            <a routerLink="/dashboard">Dashboard</a>
+            <a routerLink="/leads">Leads</a>
+            <a routerLink="/customers">Customers</a>
+            <a routerLink="/sales">Sales</a>
+            <a routerLink="/employees">Employees</a>
+            <a routerLink="/reports">Reports</a>
+        </nav>
+    </aside>
+
+    <!-- main content -->
+
+    <div class="main-content">
+        <header class="topbar">
+            <button mat-button (click)="toggleSidebar()">☰</button>
+            <h3>CRM Sales Management</h3>
+        </header>
+
+        <div class="main-content">
+            <router-outlet />
+        </div>
+
+    </div>
+
+
+</div>
