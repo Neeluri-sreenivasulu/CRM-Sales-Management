@@ -115,3 +115,34 @@
     padding: 16px;
   }
 }
+
+
+
+
+.sidebar-nav a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.sidebar-nav a mat-icon {
+  flex-shrink: 0;
+}
+
+.sidebar-nav a.active {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.sidebar.collapsed .sidebar-nav a {
+  justify-content: center;
+  padding: 13px 0;
+}
+
+.sidebar.collapsed .sidebar-nav a span {
+  display: none;
+}
+
+.page-content {
+  padding: 24px;
+}

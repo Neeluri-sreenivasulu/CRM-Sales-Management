@@ -1,10 +1,11 @@
 import { Component, signal } from '@angular/core';
 import { MatButtonModule } from '@angular/material/button';
-import { RouterLink , RouterOutlet} from '@angular/router';
+import { RouterLink , RouterLinkActive, RouterOutlet} from '@angular/router';
+import { MatIconModule } from '@angular/material/icon';
 
 @Component({
   selector: 'app-main-layout',
-  imports: [RouterOutlet, MatButtonModule, RouterLink],
+  imports: [RouterOutlet, MatButtonModule, RouterLink, MatIconModule , RouterLinkActive],
   templateUrl: './main-layout.html',
   styleUrl: './main-layout.scss',
 })
@@ -13,7 +14,7 @@ export class MainLayout {
 
 
   toggleSidebar():void{
-     this.isSidebarCollapsed.update((collapsed)=>!collapsed)
+     this.isSidebarCollapsed.update((collapsed)=>!collapsed);
   }
 
 

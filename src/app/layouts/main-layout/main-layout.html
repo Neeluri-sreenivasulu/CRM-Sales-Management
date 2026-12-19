@@ -1,32 +1,77 @@
+
 <div class="app-layout">
-    <!-- sidebar -->
-    <aside class="sidebar" [class.collapsed]="isSidebarCollapsed()">
-        <div class="sidebar-header">
-            <h2>CRM</h2>
-        </div>
-        <nav class="sidebar-nav">
-            <a routerLink="/dashboard">Dashboard</a>
-            <a routerLink="/leads">Leads</a>
-            <a routerLink="/customers">Customers</a>
-            <a routerLink="/sales">Sales</a>
-            <a routerLink="/employees">Employees</a>
-            <a routerLink="/reports">Reports</a>
-        </nav>
-    </aside>
 
-    <!-- main content -->
+  <!-- Sidebar -->
+  <aside
+    class="sidebar"
+    [class.collapsed]="isSidebarCollapsed()"
+  >
 
-    <div class="main-content">
-        <header class="topbar">
-            <button mat-button (click)="toggleSidebar()">☰</button>
-            <h3>CRM Sales Management</h3>
-        </header>
-
-        <div class="main-content">
-            <router-outlet />
-        </div>
-
+    <!-- Sidebar Header -->
+    <div class="sidebar-header">
+      <h2>CRM</h2>
     </div>
 
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar-nav">
+
+      <a routerLink="/dashboard" routerLinkActive="active">
+        <mat-icon>dashboard</mat-icon>
+        <span>Dashboard</span>
+      </a>
+
+      <a routerLink="/leads" routerLinkActive="active">
+        <mat-icon>person_search</mat-icon>
+        <span>Leads</span>
+      </a>
+
+      <a routerLink="/customers" routerLinkActive="active">
+        <mat-icon>groups</mat-icon>
+        <span>Customers</span>
+      </a>
+
+      <a routerLink="/sales" routerLinkActive="active">
+        <mat-icon>trending_up</mat-icon>
+        <span>Sales</span>
+      </a>
+
+      <a routerLink="/employees" routerLinkActive="active">
+        <mat-icon>badge</mat-icon>
+        <span>Employees</span>
+      </a>
+
+      <a routerLink="/reports" routerLinkActive="active">
+        <mat-icon>analytics</mat-icon>
+        <span>Reports</span>
+      </a>
+
+    </nav>
+
+  </aside>
+
+  <!-- Main Content -->
+  <div class="main-content">
+
+    <!-- Top Navigation Bar -->
+    <header class="topbar">
+
+      <button
+        mat-button
+        (click)="toggleSidebar()"
+        aria-label="Toggle sidebar"
+      >
+        <mat-icon>menu</mat-icon>
+      </button>
+
+      <h3>CRM Sales Management</h3>
+
+    </header>
+
+    <!-- Dynamic Page Content -->
+    <main class="page-content">
+      <router-outlet />
+    </main>
+
+  </div>
 
 </div>
